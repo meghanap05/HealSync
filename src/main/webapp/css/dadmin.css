@@ -1,0 +1,99 @@
+body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e3f2fd, #f9f9f9);
+            color: #333;
+        }
+
+        /* --- Top Bar --- */
+        .navbar {
+            background: linear-gradient(90deg, #0d47a1, #1976d2);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar h1 i {
+            color: #ffeb3b;
+        }
+
+        .navbar .links a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .navbar .links a:hover {
+            color: #ffeb3b;
+        }
+
+        /* --- Main Dashboard --- */
+        .dashboard {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .dashboard h2 {
+            font-size: 26px;
+            color: #0d47a1;
+            margin-bottom: 30px;
+        }
+
+        /* --- Cards Layout --- */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .card i {
+            font-size: 45px;
+            color: #1976d2;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+            color: #0d47a1;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        /* --- Footer --- */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+            padding: 15px;
+        }
